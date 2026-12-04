@@ -1,0 +1,25 @@
+# Order Management System: Sales and Fulfilment Data
+
+This site contains the article "Where OMS data connects across sales and fulfillment".
+
+## Primary topic
+How order management system data connects sales activity with inventory, dispatch, invoicing and customer communication.
+
+## Primary keyword
+order management system
+
+## Article topics
+- OMS order capture and payment status
+- Inventory checks and stock allocation across locations
+- Picking, packing and dispatch
+- Customer order updates
+- Data quality and common record issues
+- Integration across online, retail, marketplace, phone and wholesale channels
+- Australian business logistics and fulfilment
+- Reporting, team workflows and data governance
+
+## Related resource
+https://www.easyvend.com.au/online-order-management-system/
+
+## Content scope
+The article is informational. Confirm current software features, integrations, pricing and availability with the provider.
